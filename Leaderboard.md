@@ -3,16 +3,16 @@
 This is the leaderboard set of functions of the RO-Create Framework for Roblox.
 
 #### Methods
-> [.newLeaderboard](#,newLeaderboard)
+> [.newLeaderboard](#.newLeaderboard)
 
-> [:addNewColumn](#,addNewColumn)
+> [:addNewColumn](#.addNewColumn)
 
-> [:editExistingColumn](#,editExistingColumn)
+> [:editExistingColumn](#.editExistingColumn)
 
-> [:removeColumn](#,removeColumn)
+> [:removeColumn](#.removeColumn)
 
 #### Properties
-> [reason](#reason)  
+> NONE
 
 
 # Methods
@@ -61,33 +61,3 @@ info should be represented by something along these lines:
  `require([player].Leaderboard):editExistingColumn( columnName )`.
 >
 > **Returns: nil**
-
-# Properties
-## .reason
-> The reason for the ban, if one was set. This should be from 1 to 512 characters
-in length.
->
-> **Type: string|nil**
-
-## .guild
-> The guild in which this ban object exists.
->
-> **Type: Guild**
-
-## .user
-> The user that this ban object represents.
->
-> **Type: User**
-
-### **Inherited from [[Container]]**  
-
-## .client
-> A shortcut to the client object to which this container is visible.
->
-> **Type: Client**
-
-## .parent
-> The parent object of to which this container is a child. For example, the parent
-of a role is the guild in which the role exists.
->
-> **Type: Container|Client**
